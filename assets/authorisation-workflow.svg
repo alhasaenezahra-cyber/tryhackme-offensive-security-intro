@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="352" viewBox="0 0 800 352" role="img" aria-labelledby="title desc">
+  <title id="title">Authorisation for administrative actions</title>
+  <desc id="desc">A request reaches a server-side permission check. A permitted action updates the record and is logged. A denied action leaves the record unchanged and is logged.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#335b72"/>
+    </marker>
+  </defs>
+  <rect width="800" height="352" rx="18" fill="#edf4f7"/>
+  <g fill="#fff" stroke="#94b1bf">
+    <rect x="250" y="65" width="300" height="48" rx="9"/>
+    <rect x="250" y="142" width="300" height="52" rx="9"/>
+    <rect x="44" y="242" width="316" height="81" rx="10"/>
+    <rect x="440" y="242" width="316" height="81" rx="10"/>
+  </g>
+  <g fill="none" stroke="#335b72" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M400 113V139"/>
+    <path d="M400 194V218H202V239"/>
+    <path d="M400 194V218H598V239"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif" fill="#13364b">
+    <text x="400" y="40" font-size="25" font-weight="700">Authorisation for administrative actions</text>
+    <text x="400" y="95" font-size="17">Request a privileged action</text>
+    <text x="400" y="174" font-size="17" font-weight="700">Server checks permissions</text>
+    <text x="202" y="270" font-size="17" font-weight="700">Permission granted</text>
+    <text x="202" y="298" font-size="15">Update the record and log the change</text>
+    <text x="598" y="270" font-size="17" font-weight="700">Permission denied</text>
+    <text x="598" y="298" font-size="15">Block and log the request</text>
+  </g>
+</svg>
